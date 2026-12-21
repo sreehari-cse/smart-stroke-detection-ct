@@ -1,38 +1,59 @@
-# Smart Stroke Detection Using CT Images
+# 🧠 Smart Stroke Detection Using Brain CT Images
 
 ## 📌 Project Overview
 
-Smart Stroke Detection is my B.Tech final-year project. The project focuses on detecting brain stroke conditions using CT scan images with the help of deep learning techniques.
+Smart Stroke Detection is a B.Tech final-year academic project that focuses on identifying brain stroke conditions from CT scan images using deep learning techniques.
 
-The model was developed using Python and executed in Google Colab.
+The project explores how Artificial Intelligence can support medical image analysis and assist in the detection of brain abnormalities.
 
-## 🎯 Project Objectives
+The model was developed using Python and Google Colab.
 
-- Analyse brain CT scan images.
-- Apply deep learning techniques for stroke detection.
-- Explore the use of AI in medical image analysis.
+## 🎯 Objectives
+
+- Analyse brain CT scan images using deep learning.
+- Identify stroke-related patterns in CT images.
+- Explore AI-based approaches to medical image analysis.
+- Develop a model for automated image classification.
 
 ## 🛠️ Technologies Used
 
 - Python
 - Deep Learning
 - Google Colab
-- CT Image Processing
+- Medical Image Processing
 
-## ⚙️ Development Environment
+## ⚙️ Project Implementation
 
-The project was developed and executed using Google Colab.
+1. Load the CT scan image dataset.
+2. Preprocess the images.
+3. Prepare the data for model training.
+4. Train the deep learning model.
+5. Evaluate the model using appropriate performance metrics.
+6. Test the model with CT scan images.
 
-## 📂 Project Structure
+## 📂 Repository Structure
 
-The repository contains the project source code, notebook, and related documentation.
+```text
+smart-stroke-detection-ct/
+│
+├── README.md
+└── smart_stroke_detection.ipynb
+```
+
+## 🚀 How to Run
+
+1. Open the notebook in Google Colab.
+2. Upload or connect the required dataset.
+3. Install the required dependencies.
+4. Execute the notebook cells in order.
+5. View the model predictions and evaluation results.
 
 ## 👨‍💻 Developer
 
-Sreehari S
+**Sreehari S**
 
-B.Tech Computer Science and Engineering
+B.Tech in Computer Science and Engineering
 
 ---
 
-*B.Tech Final-Year Academic Project*
+*B.Tech Final-Year Project*
